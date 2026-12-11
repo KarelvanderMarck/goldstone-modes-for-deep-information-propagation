@@ -69,9 +69,9 @@ The resulting figure is intended as a partial reproduction of **Figure 3 (left p
 
 | Parameter | Paper | This project |
 |---|---:|---:|
-| Weight standard deviations (training) | 8 | 5 |
+| Weight standard deviations (training) | 8 | 10 |
 | Random seeds | 5 | 1 |
-| Order-parameter standard deviations | 50 | 5 |
+| Order-parameter standard deviations | 50 | 10 |
 | Order-parameter repetitions | 200 | 20 |
 | Hidden features | 64 | 64 |
 | Internal layers | 100 | 100 |
